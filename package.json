@@ -1,0 +1,1 @@
+{"name":"papynos-mvp","version":"0.4.0","private":true,"type":"module","scripts":{"dev":"node server.mjs","build":"tsc","check":"tsc --noEmit"},"devDependencies":{"typescript":"^5.9.3"}}
